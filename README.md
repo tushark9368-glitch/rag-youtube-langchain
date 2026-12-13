@@ -104,5 +104,3 @@ You can change these values at the top of `main.py`:
 
 ---
 
-
-This project is for educational purposes.
