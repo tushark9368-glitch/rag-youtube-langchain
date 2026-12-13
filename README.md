@@ -104,14 +104,5 @@ You can change these values at the top of `main.py`:
 
 ---
 
-## 📝 Notes
-
-- Requires a valid OpenAI API key with access to embeddings and chat models.
-- The video must have English captions available.
-- FAISS is used as an in-memory vector store (suitable for small/medium transcripts).
-
----
-
-## License
 
 This project is for educational purposes.
